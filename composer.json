@@ -30,6 +30,6 @@
     },
     "require-dev": {
         "jakub-onderka/php-parallel-lint": "dev-master",
-        "phpunit/phpunit": "7.5.x-dev"
+        "phpunit/phpunit": "8.5.52"
     }
 }
